@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Guide - Getting Started</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2980, #26d0ce);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        header {
+            background: #0d112b;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #6b7cff;
+            font-size: 1.2rem;
+        }
+        
+        .content {
+            padding: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .step-box {
+            background: #f8f9ff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .step-number {
+            background: #4e54c8;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        h2 {
+            color: #1a2980;
+            margin-bottom: 15px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+        }
+        
+        code {
+            background: #0d112b;
+            color: #6b7cff;
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+        
+        pre {
+            background: #0d112b;
+            color: #6b7cff;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: monospace;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #4e54c8;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+        
+        .btn:hover {
+            background: #3a3f9c;
+            transform: translateY(-2px);
+        }
+        
+        .tips {
+            background: #fff4e5;
+            border-left: 4px solid #ffb347;
+            padding: 20px;
+            margin: 30px;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .tips h3 {
+            color: #e67e22;
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f1f3ff;
+            color: #6b7cff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>GitHub Getting Started Guide</h1>
+            <p class="subtitle">A step-by-step guide to using your repository</p>
+        </header>
+        
+        <div class="content">
+            <div class="step-box">
+                <div class="step-number">1</div>
+                <h2>Create Your Repository</h2>
+                <p>You've already done this! Your repository is like a folder where your project files live.</p>
+                <p>If you haven't created one yet:</p>
+                <ol>
+                    <li>Go to <a href="https://github.com" target="_blank">github.com</a></li>
+                    <li>Click the "+" icon in the top right</li>
+                    <li>Select "New repository"</li>
+                    <li>Give it a name and click "Create"</li>
+                </ol>
+            </div>
+            
+            <div class="step-box">
+                <div class="step-number">2</div>
+                <h2>Upload Your Files</h2>
+                <p>There are several ways to add files to your repository:</p>
+                <ul>
+                    <li><strong>Web upload:</strong> Drag and drop files directly on GitHub</li>
+                    <li><strong>Git commands:</strong> Use terminal commands (more advanced)</li>
+                    <li><strong>GitHub Desktop:</strong> Use the visual desktop app</li>
+                </ul>
+                <a href="https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository" target="_blank" class="btn">Learn How to Upload</a>
+            </div>
+            
+            <div class="step-box">
+                <div class="step-number">3</div>
+                <h2>Enable GitHub Pages</h2>
+                <p>Turn your repository into a live website:</p>
+                <ol>
+                    <li>Go to your repository on GitHub</li>
+                    <li>Click "Settings"</li>
+                    <li>Select "Pages" from the left sidebar</li>
+                    <li>Under "Source", select "main" branch</li>
+                    <li>Click "Save"</li>
+                </ol>
+                <p>Your site will be available at: <code>https://yourusername.github.io/repositoryname</code></p>
+            </div>
+            
+            <div class="step-box">
+                <div class="step-number">4</div>
+                <h2>HTML Basics</h2>
+                <p>Here's a simple HTML file structure:</p>
+                <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Your Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello World!&lt;/h1&gt;
+    &lt;p&gt;Your content here.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+                </pre>
+                <p>Save this as <code>index.html</code> and upload it to your repository.</p>
+            </div>
+        </div>
+        
+        <div class="tips">
+            <h3>Quick Tips</h3>
+            <ul>
+                <li>Name your main HTML file <code>index.html</code> - it's the default page websites load</li>
+                <li>Use GitHub's web interface if you're not comfortable with command line tools</li>
+                <li>Your site may take a few minutes to publish after enabling GitHub Pages</li>
+                <li>You can edit files directly on GitHub after uploading them</li>
+            </ul>
+        </div>
+        
+        <footer>
+            <p>Need more help? Visit <a href="https://docs.github.com" target="_blank">GitHub Documentation</a></p>
+        </footer>
+    </div>
+</body>
+</html>
